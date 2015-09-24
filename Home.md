@@ -5,7 +5,7 @@ workload: 1 success:6290	fail:0	score:1359
 
 
 
-# ログ
+# ログ解析
 https://github.com/matsuu/kataribe.git
 
 ```
